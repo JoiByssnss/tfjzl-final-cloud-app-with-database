@@ -95,7 +95,7 @@ class Question(models.Model):
     question_text = models.CharField(max_length=200)
     grade = models.IntegerField(default=50)
 
-   def __str__(self):       
+    def __str__(self):       
        return self.question_text
        
     def is_get_score(self, selected_ids): 
