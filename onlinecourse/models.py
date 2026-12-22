@@ -96,7 +96,7 @@ class Question(models.Model):
     grade = models.IntegerField(default=50)
 
     def __str__(self):
-        return "Question: " + self.content
+        return "Question: " + self.question_text
     	# method to calculate if the learner gets the score of the question
     
     def is_get_score(self, selected_ids):
@@ -113,7 +113,7 @@ class Choice(models.Model):
     is_correct = models.BooleanField(default=False)
     
     def __str__(self):        
-        return "Choice: " + self.content
+        return "Choice: " + self.choice_text
 
 class Submission(models.Model):
     enrollment = models.ForeignKey(Enrollment, on_delete=models.CASCADE)
